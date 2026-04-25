@@ -1,0 +1,13 @@
+var m="yaşasın türkmenistan"
+
+
+
+function abc(parametre){
+    slg=''
+    for(i=0;i<parametre.length;i++){
+        slg=slg+parametre[i]
+        alert(slg)
+    }}
+
+
+abc(m)
